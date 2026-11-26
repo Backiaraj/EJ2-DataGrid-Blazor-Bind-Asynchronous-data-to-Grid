@@ -17,37 +17,39 @@ The repository contains a dedicated Blazor application that focuses specifically
 
 ## Prerequisites
 
-* Visual Studio 2022 or Visual Studio Code
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download the repository.
-2. Open the verified solution file: `CrudAsynchronousSample.sln`.
-3. Restore NuGet packages.
-4. Ensure the startup project is `CrudAsynchronousSample` if multiple startup projects are present.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
-7. Access the application at the local URL displayed by the ASP.NET Core launch output. `[VERIFY: local development URL]`
+* Checkout this project to a location in your disk.
+* Open the project (`BindAsynchronousData.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory that contains `CrudAsynchronousSample.csproj`.
+* Checkout this project to a location in your disk.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Navigate to the repository root.
 
 ```bash
+cd EJ2-DataGrid-Blazor-Bind-Asynchronous-data-to-Grid
 dotnet restore
 dotnet run
 ```
 
-## Project Structure
+Open the URL displayed in the terminal after the application starts.
+
+## Project structure
 
 - `Pages/` — contains the Razor page that hosts the Syncfusion DataGrid and initiates the asynchronous data-binding workflow.
 - `Data/` — contains the sample models and service implementation used to generate or retrieve asynchronous data for the Grid.
 
-## Support and Feedback
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
