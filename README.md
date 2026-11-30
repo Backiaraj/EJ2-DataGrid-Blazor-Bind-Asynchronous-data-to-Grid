@@ -6,7 +6,7 @@ This sample demonstrates how to retrieve data asynchronously from a service and 
 
 The repository contains a dedicated Blazor application that focuses specifically on asynchronous data loading and Grid binding behavior rather than advanced Grid editing, filtering, or remote data management scenarios.
 
-## Key Features
+## Features
 
 - Demonstrates asynchronous retrieval of data from a service layer before rendering records in the Grid.
 - Shows how a Syncfusion Blazor DataGrid can be populated after an asynchronous operation completes.
