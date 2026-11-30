@@ -31,14 +31,19 @@ The repository contains a dedicated Blazor application that focuses specifically
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `BindAsynchronousData.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd EJ2-DataGrid-Blazor-Bind-Asynchronous-data-to-Grid
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
