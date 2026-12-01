@@ -49,11 +49,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Project structure
-
-- `Pages/` — contains the Razor page that hosts the Syncfusion DataGrid and initiates the asynchronous data-binding workflow.
-- `Data/` — contains the sample models and service implementation used to generate or retrieve asynchronous data for the Grid.
-
 ## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
